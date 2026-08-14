@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "WhatsApp Clone",
+    "slug": "whatsapp-clone-tasks",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "scheme": "wachat",
+    "newArchEnabled": true,
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.whatsappclonetasks",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Used to take photos to share in chat.",
+        "NSPhotoLibraryUsageDescription": "Used to select photos to share in chat."
+      }
+    },
+    "android": {
+      "package": "com.example.whatsappclonetasks",
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow $(PRODUCT_NAME) to access your photos.",
+          "cameraPermission": "Allow $(PRODUCT_NAME) to use the camera."
+        }
+      ],
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Allow $(PRODUCT_NAME) to record voice messages."
+        }
+      ],
+      "expo-local-authentication"
+    ]
+  }
+}
